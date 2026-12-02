@@ -100,3 +100,4 @@
 .gmsg{font-size:.84rem;color:var(--clay);min-height:1.2em;line-height:1.5}
 .gback{font-size:.8rem;color:var(--muted);text-decoration:none;align-self:flex-start}
 #admGate .adm-ask-box{gap:14px}
+.adm-ask-box,.adm-ask-box .adm-title b{color:#1b1915}
