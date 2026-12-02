@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 .adm,.adm-fab,.adm-bar,.adm-ask{--forest:#16281e;--paper:#f8f3e9;--ink:#1b1915;--line:rgba(27,25,21,.13);--muted:#665d4e;--sand:#e4d3ad;--cream:#efe5d1;--gold:#c49a4a;--deep:#0d1912;--clay:#a4532c;--display:'Montserrat','Helvetica Neue',Arial,sans-serif;--body:'Poppins','Segoe UI',system-ui,sans-serif;color-scheme:light}
 .adm .badge{width:40px;height:40px}
 /* ===== website editor (only editors see it) ===== */
