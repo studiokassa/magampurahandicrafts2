@@ -34,7 +34,7 @@ function gate(msg,mode){
       $('#gGo').disabled=true;$('#gMsg').textContent=signup?'Creating your login…':'Signing in…';
       try{
         if(signup){const {error}=await SB.auth.signUp({email,password,options:{emailRedirectTo:location.origin+'/admin'}});if(error)throw error;
-          $('#gMsg').textContent='Done. Check your email and tap the confirmation link, then sign in here. If you are not approved yet, ask Kassa Advertising to approve this email.';}
+          signup=false;$('#gGo').textContent='Sign in';$('#gSwitch').textContent='First time? Create your login';$('#gPass').value='';$('#gMsg').textContent='Login created. Confirm your email if asked, then type your password again and press Sign in.';}
         else{const {data,error}=await SB.auth.signInWithPassword({email,password});if(error)throw error;afterLogin(data.user)}
       }catch(err){$('#gMsg').textContent=/confirm/i.test(err.message||'')?'Please confirm your email first. Open the link we sent you.':/invalid/i.test(err.message||'')?'Email or password is wrong.':'Could not sign in: '+(err.message||'try again')}
       finally{$('#gGo').disabled=false}};
